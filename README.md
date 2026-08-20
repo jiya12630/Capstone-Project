@@ -1,104 +1,82 @@
 # 🔥 ResumeRoast AI
 
-> **Your resume. The recruiter has no mercy.**
+> Your resume. The recruiter has no mercy.
 
-ResumeRoast AI is an AI-powered resume analysis application built with **Streamlit and Google Gemini**. It evaluates a candidate's resume against a target job description and provides recruiter-style feedback, ATS scoring, keyword analysis, skill gaps, bullet-point improvements, and an actionable improvement plan.
+ResumeRoast AI is an AI-powered resume analysis and optimization tool designed to help students and entry-level candidates improve their resumes for specific job descriptions.
 
----
+The application analyzes a candidate's resume against a target job description and provides recruiter-style feedback, ATS analysis, skill-gap identification, and AI-powered bullet-point improvements.
 
-## 🚀 Features
+## 🚀 Live Demo
+
+🌐 **[ResumeRoast AI](https://capstone-project-4x83cg9ysxqhbjfeu9nftp.streamlit.app/)**
+
+## ✨ Features
 
 ### 📄 Resume Analysis
-- Upload a resume in PDF, DOCX, or TXT format.
-- Extract and analyze resume content.
-- Compare the resume against a target job description.
+- Upload PDF, DOCX, or TXT resumes
+- Extract and analyze resume content
+- Compare resume against a target job description
 
-### 📊 Recruiter Dashboard
-The application generates:
-- ATS Score
-- Keyword Match Percentage
-- Skill Gap Count
-- Missing Keywords
-- ATS Score Breakdown
-- Resume Section Analysis
+### 🎯 ATS Analysis
+- ATS compatibility score
+- Keyword matching percentage
+- Technical skill evaluation
+- Experience relevance
+- Project relevance
+- Impact and quantification analysis
 
 ### 🔑 Keyword Analysis
-Identifies:
-- Matched technical keywords
-- Missing job-specific keywords
-- Data Analyst skills
+- Matched keywords
+- Missing keywords
 - Skill gaps
-- Business and analytical terminology
+- Job-specific terminology recommendations
 
 ### 💀 Bullet Point Roast
-The AI evaluates resume bullet points and identifies weak, generic, or passive descriptions.
+Identifies weak, generic, or passive resume bullet points and explains why they need improvement.
 
 ### ✍️ AI Bullet Rewriter
-For each weak bullet point, ResumeRoast AI provides:
-- Original bullet
-- Improved bullet
-- Explanation of why the improved version is stronger
+Generates stronger, result-oriented bullet points using:
+- Action verbs
+- Relevant technical skills
+- Quantifiable impact
+- Job-specific terminology
 
-The system avoids inventing unsupported achievements and can use placeholders where actual metrics are required.
-
-### 🚀 Improvement Plan
-Provides prioritized recommendations for improving:
-1. Resume impact and quantification
-2. Project relevance
-3. Technical and business keywords
-4. Stakeholder communication
-5. Data analysis positioning
-
-### 🎯 Recruiter Verdict
-Generates a final recruiter-style assessment with:
-- Overall candidate evaluation
+### 📊 Recruiter Dashboard
+Provides a recruiter-style summary including:
+- ATS score
+- Keyword match
+- Skill gaps
+- Missing keywords
+- Strong resume sections
 - Recruiter concerns
-- Highest-priority improvements
-- Final recommendations
+- Improvement priorities
+- Final recruiter verdict
 
----
+### 🎯 Recruiter Personalization
+Users can select:
+- Recruiter personality
+- Target experience level
+
+This allows the analysis to adapt to different recruiting perspectives.
 
 ## 🛠️ Tech Stack
 
-| Technology | Purpose |
-|---|---|
-| Python | Application logic |
-| Streamlit | Web application UI |
-| Google Gemini API | AI-powered resume analysis |
-| Pandas | Data processing and dashboard tables |
-| PyPDF / PDF processing | Resume text extraction |
-| python-docx | DOCX resume processing |
-| Git & GitHub | Version control |
+- **Python**
+- **Streamlit**
+- **Google Gemini API**
+- **Pandas**
+- **PyPDF**
+- **python-docx**
+- **Git & GitHub**
 
----
+## 🏗️ Project Structure
 
-## 🏗️ System Architecture
-
-```mermaid
-flowchart TD
-    A[User] --> B[Streamlit UI]
-
-    B --> C[Resume Upload]
-    B --> D[Target Job Description]
-
-    C --> E[Resume Text Extraction]
-    D --> F[Job Description Processing]
-
-    E --> G[Resume + Job Context]
-    F --> G
-
-    G --> H[Google Gemini API]
-
-    H --> I[ATS Analysis]
-    H --> J[Keyword Analysis]
-    H --> K[Skill Gap Analysis]
-    H --> L[Bullet Point Analysis]
-    H --> M[Improvement Recommendations]
-
-    I --> N[Recruiter Dashboard]
-    J --> N
-    K --> N
-    L --> N
-    M --> N
-
-    N --> O[Final Recruiter Verdict]
+```text
+ResumeRoast AI/
+│
+├── app.py
+├── app_backup_working.py
+├── requirements.txt
+├── README.md
+├── .gitignore
+└── .env
